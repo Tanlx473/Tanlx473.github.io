@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeremy Tan | Personal Website</title>
+    <meta name="description" content="Jeremy Tan's personal portfolio website." />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- =========================
+     Navbar
+========================== -->
+<header class="site-header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">Jeremy Tan</a>
+
+        <div class="nav-right">
+            <nav class="nav-links">
+                <a href="index.html" data-en="Home" data-zh="首页">Home</a>
+                <a href="about.html" data-en="About" data-zh="关于">About</a>
+                <a href="projects.html" data-en="Projects" data-zh="项目">Projects</a>
+                <a href="contact.html" data-en="Contact" data-zh="联系">Contact</a>
+                <a href="#" target="_blank" data-en="Notes" data-zh="笔记">Notes</a>
+            </nav>
+
+            <div class="language-switcher">
+                <button class="language-btn" id="languageBtn" aria-label="Change language">🌐</button>
+                <div class="language-dropdown" id="languageDropdown">
+                    <button class="language-option" onclick="setLanguage('en')">🇬🇧 English</button>
+                    <button class="language-option" onclick="setLanguage('zh')">🇨🇳 简体中文</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- =========================
+     Landing Section
+========================== -->
+
+<section class="landing">
+    <div class="landing-content">
+        <h1 class="landing-title">
+            <span data-en="Hi, I’m Jeremy Tan." data-zh="你好，我是 Jeremy Tan。">
+                Hi, I’m Jeremy Tan.
+            </span>
+            <br />
+            <span data-en="A Computer Science student." data-zh="一名计算机科学学生。">
+                A Computer Science student.
+            </span>
+        </h1>
+
+        <h3 class="landing-subtitle"
+            data-en="Building my path in AI and Software."
+            data-zh="在人工智能与软件领域构建我的成长路径。">
+            Building my path in AI and Software.
+        </h3>
+
+        <button class="scroll-down" onclick="scrollToContent()">
+            <span class="scroll-text"
+                  data-en="View More"
+                  data-zh="查看更多">
+                View More
+            </span>
+            <span class="scroll-icon">⬇️</span>
+        </button>
+    </div>
+</section>
+
+
+<section id="main-content">
+
+    <!-- =========================
+         Hero Section
+    ========================== -->
+    <section class="hero">
+        <div class="container hero-content">
+            <p class="hero-subtitle"
+               data-en="Computer Science Undergraduate"
+               data-zh="计算机科学本科生">
+                Computer Science Undergraduate
+            </p>
+
+            <h1 class="hero-title">
+                <span data-en="Hi, I’m" data-zh="你好，我是">Hi, I’m</span>
+                <span>Jeremy Tan</span>.
+            </h1>
+
+            <p class="hero-description"
+               data-en="I’m a Computer Science student interested in software engineering, AI, robotics, and building useful digital products."
+               data-zh="我是一名计算机科学学生，关注软件工程、人工智能、机器人以及实用数字产品的构建。">
+                I’m a Computer Science student interested in software engineering, AI, robotics,
+                and building useful digital products.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="projects.html"
+                   class="btn btn-primary"
+                   data-en="View Projects"
+                   data-zh="查看项目">
+                    View Projects
+                </a>
+                <a href="contact.html"
+                   class="btn btn-secondary"
+                   data-en="Contact Me"
+                   data-zh="联系我">
+                    Contact Me
+                </a>
+                <a href="#"
+                   class="btn btn-outline"
+                   target="_blank"
+                   data-en="Notes / Blog"
+                   data-zh="笔记 / 博客">
+                    Notes / Blog
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         About Preview
+    ========================== -->
+    <section class="section about-preview">
+        <div class="container">
+            <h2 class="section-title"
+                data-en="About Me"
+                data-zh="关于我">
+                About Me
+            </h2>
+
+            <p class="section-text"
+               data-en="I am currently studying Computer Science and exploring areas such as software development, data structures, operating systems, AI, and robotics. I enjoy building projects, learning new technologies, and turning ideas into practical products."
+               data-zh="我目前正在学习计算机科学，并探索软件开发、数据结构、操作系统、人工智能和机器人等方向。我喜欢做项目、学习新技术，并把想法转化为实际产品。">
+                I am currently studying Computer Science and exploring areas such as software
+                development, data structures, operating systems, AI, and robotics.
+                I enjoy building projects, learning new technologies, and turning ideas into
+                practical products.
+            </p>
+
+            <a href="about.html"
+               class="text-link"
+               data-en="Learn more about me →"
+               data-zh="进一步了解我 →">
+                Learn more about me →
+            </a>
+        </div>
+    </section>
+
+    <!-- =========================
+         Featured Projects
+    ========================== -->
+    <section class="section featured-projects">
+        <div class="container">
+            <h2 class="section-title"
+                data-en="Featured Projects"
+                data-zh="精选项目">
+                Featured Projects
+            </h2>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3 class="project-card__title"
+                        data-en="Personal Website"
+                        data-zh="个人网站">
+                        Personal Website
+                    </h3>
+
+                    <p class="project-card__description"
+                       data-en="My personal portfolio website built with HTML, CSS, and JavaScript, with a future plan to migrate to React / Next.js."
+                       data-zh="这是我使用 HTML、CSS 和 JavaScript 构建的个人作品集网站，未来计划迁移到 React / Next.js。">
+                        My personal portfolio website built with HTML, CSS, and JavaScript,
+                        with a future plan to migrate to React / Next.js.
+                    </p>
+
+                    <p class="project-card__stack">
+                        <strong data-en="Tech Stack:" data-zh="技术栈：">Tech Stack:</strong>
+                        <span data-en="HTML, CSS, JavaScript" data-zh="HTML、CSS、JavaScript">HTML, CSS, JavaScript</span>
+                    </p>
+                </div>
+
+                <!--Demo Project-->
+                <div class="project-card">
+                    <h3 class="project-card__title"
+                        data-en="Demo Project:Employee Management System"
+                        data-zh="示例项目：员工管理系统">
+                        Employee Management System
+                    </h3>
+
+                    <p class="project-card__description"
+                       data-en="A Java-based command-driven employee management system implementing object-oriented design and undo/redo functionality."
+                       data-zh="一个基于 Java 的命令驱动员工管理系统，实现了面向对象设计以及撤销/重做功能。">
+                        A Java-based command-driven employee management system implementing
+                        object-oriented design and undo/redo functionality.
+                    </p>
+
+                    <p class="project-card__stack">
+                        <strong data-en="Tech Stack:" data-zh="技术栈：">Tech Stack:</strong>
+                        <span data-en="Java, OOP, Command Pattern" data-zh="Java、面向对象编程、命令模式">Java, OOP, Command Pattern</span>
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3 class="project-card__title"
+                        data-en="More Projects Coming Soon"
+                        data-zh="更多项目即将上线">
+                        More Projects Coming Soon
+                    </h3>
+
+                    <p class="project-card__description"
+                       data-en="I am continuously building and refining new academic and personal projects in software, AI, and related areas."
+                       data-zh="我正在持续构建和完善更多与软件、人工智能及相关方向有关的学术和个人项目。">
+                        I am continuously building and refining new academic and personal projects
+                        in software, AI, and related areas.
+                    </p>
+
+                    <p class="project-card__stack">
+                        <strong data-en="Tech Stack:" data-zh="技术栈：">Tech Stack:</strong>
+                        <span data-en="In Progress" data-zh="进行中">In Progress</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-action">
+                <a href="projects.html"
+                   class="btn btn-primary"
+                   data-en="See All Projects"
+                   data-zh="查看全部项目">
+                    See All Projects
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================
+         Notes / Writing
+    ========================== -->
+    <section class="section notes-section">
+        <div class="container">
+            <h2 class="section-title"
+                data-en="Notes & Writing"
+                data-zh="笔记与写作">
+                Notes & Writing
+            </h2>
+
+            <p class="section-text"
+               data-en="I also maintain a space for technical notes, study reflections, and project logs. This section will gradually grow into my personal knowledge archive."
+               data-zh="我也会维护一个用于记录技术笔记、学习反思和项目日志的空间。这个部分会逐步发展为我的个人知识档案库。">
+                I also maintain a space for technical notes, study reflections, and project logs.
+                This section will gradually grow into my personal knowledge archive.
+            </p>
+
+            <a href="#"
+               target="_blank"
+               class="btn btn-secondary"
+               data-en="Visit Notes"
+               data-zh="访问我的笔记">
+                Visit Notes
+            </a>
+        </div>
+    </section>
+
+</section>
+
+
+<!-- =========================
+     Footer
+========================== -->
+<footer class="site-footer">
+    <div class="container footer-content">
+        <p data-en="© 2026 Jeremy Tan. All rights reserved."
+           data-zh="© 2026 Jeremy Tan。保留所有权利。">
+            © 2026 Jeremy Tan. All rights reserved.
+        </p>
+        <div class="footer-links">
+            <a href="https://github.com/Tanlx473" target="_blank">GitHub</a>
+            <a href="mailto:your-email@example.com"
+               data-en="Email"
+               data-zh="邮箱">
+                Email
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
